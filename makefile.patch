@@ -1,0 +1,11 @@
+--- Makefile.in.org	2025-11-29 19:15:03.888889154 +0800
++++ Makefile.in	2025-11-29 19:15:12.169912295 +0800
+@@ -936,7 +936,7 @@
+ 	    else \
+ 		echo " $(RANLIB) $(DESTDIR)$(pkglibdir)/$$p";\
+ 		$(RANLIB) $(DESTDIR)$(pkglibdir)/$$p;\
+-		ln -s $(DESTDIR)$(pkglibdir)/$$p $(DESTDIR)$(libdir)/$$p;\
++		ln -s -r $(DESTDIR)$(pkglibdir)/$$p $(DESTDIR)$(libdir)/$$p;\
+ 	    fi; \
+ 	    ext=`echo $$p|sed -e "s/.*\.//"`;\
+ 	    if test "x$$ext" = "xdll"; then \
