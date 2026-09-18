@@ -4,7 +4,7 @@
 
 Name:          nsf
 Summary:       Next Scripting Framework (NSF)
-Version:       2.4.0
+Version:       2.5.0
 Release:       1
 License:       MIT
 Group:         Development/Libraries/Tcl
@@ -67,7 +67,7 @@ rm -rf %buildroot
 %{tcl_archdir}/%{name}%{version}/serialize
 %{tcl_archdir}/%{name}%{version}/xotcl
 %{tcl_archdir}/%{name}%{version}/COPYRIGHT
-%{tcl_archdir}/%{name}%{version}/libnsf2.4.0.so
+%{tcl_archdir}/%{name}%{version}/libnsf%{version}.so
 %{tcl_archdir}/%{name}%{version}/pkgIndex.tcl 
 /usr/share/man/man1/nxsh.1.gz
 /usr/share/man/man1/nxwish.1.gz
@@ -82,9 +82,9 @@ rm -rf %buildroot
 %files devel
 %defattr(-,root,root)
 %dir %{tcl_archdir}/%{name}%{version}
-%{tcl_archdir}/%{name}%{version}/libnsfstub2.4.0.a
+%{tcl_archdir}/%{name}%{version}/libnsfstub%{version}.a
 /usr/%{_lib}/nsfConfig.sh
-/usr/%{_lib}/libnsf2.4.0.so
+/usr/%{_lib}/libnsf%{version}.so
 /usr/include/nsf.h
 /usr/include/nsfDecls.h
 /usr/include/nsfInt.h
